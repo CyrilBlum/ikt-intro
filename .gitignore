@@ -44,3 +44,17 @@ next-env.d.ts
 /work/
 *.pkg
 tsconfig.tsbuildinfo
+
+# Anweisungen für Agenten gehören nicht ins Repo (IT-FDU hat Zugriff)
+AGENTS.md
+CLAUDE.md
+GEMINI.md
+CODEX.md
+HANDOFF.md
+DELEGATE-*.md
+.claude/
+.agents/
+.codex/
+.gemini/
+.cursor/
+.github/copilot-instructions.md
